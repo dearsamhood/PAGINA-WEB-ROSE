@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ca6445">
+<title>ROSĒ | Café y bistró</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a href="#inicio" aria-label="ROSĒ, inicio"><svg class="lg" viewBox="0 0 202 77" fill="currentColor"><use href="#logo"/></svg></a>
+    <nav id="nav" aria-label="Secciones"><a href="#menu">Menú</a><a href="#nosotros">Nosotros</a><a href="#rewards">Rewards</a><a href="#visita">Visítanos</a></nav>
+    <a class="btn" href="https://rose-app-miguelauza.netlify.app">Abrir la app</a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h22M3 14h22M3 21h22"/></svg></button>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <svg class="big" viewBox="0 0 202 77" fill="currentColor" role="img" aria-label="ROSĒ"><use href="#logo"/></svg>
+      <p>Café, repostería y gastronomía hechos con cuidado, en Miguel Auza.</p>
+      <div class="cta"><a class="btn" href="#menu">Ver el menú</a><a class="btn line" href="#rewards">Conoce Rewards</a></div>
+    </div>
+    <div class="pics"><img class="a ticket" src="img/inicio-0.jpg" alt="Pareja brindando con cócteles en ROSĒ"><img class="b" src="img/nosotros-3.jpg" alt="Postre decorado con flores"></div>
+  </div>
+</section>
+
+<section class="promo">
+  <div class="wrap">
+    <div class="pcard ticket">
+      <img src="img/nosotros-2.jpg" alt="Mesa para dos con rosas y copas">
+      <div class="tx">
+        <small>Tenemos algo nuevo para ti</small>
+        <h2>Sábado de dos</h2>
+        <div class="coupon"><b>10% OFF</b><span>Compra 2 combos<br>FILETE + MOJITO</span></div>
+        <p>Válido para dos personas · Sábados de enero a marzo 2027</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="mh"><div><h2 class="t"><i>el</i>Menú</h2><p>Platillos, bebidas y postres de la casa. Los precios están en pesos mexicanos.</p></div>
+      <label class="sbox"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#928580" stroke-width="1.6"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5"/></svg><input id="q" type="search" placeholder="Buscar en el menú" autocomplete="off" aria-label="Buscar en el menú"></label></div>
+    <div class="cats" role="tablist" id="cats">
+      <button class="cat ticket" role="tab" data-c="alimentos" aria-selected="true"><span>Alimentos</span><img src="img/menu-2.jpg" alt=""></button>
+      <button class="cat ticket" role="tab" data-c="bebidas" aria-selected="false"><span>Bebidas</span><img src="img/menu-0.jpg" alt="" style="transform:scaleX(-1)"></button>
+      <button class="cat ticket" role="tab" data-c="postres" aria-selected="false"><span>Postres</span><img src="img/menu-4.jpg" alt=""></button>
+    </div>
+    <div class="sub" id="sub" role="tablist"></div>
+    <div class="cols" id="list"></div>
+  </div>
+</section>
+
+<section class="nos" id="nosotros">
+  <div class="wrap">
+    <div class="og">
+      <div>
+        <h2 class="t"><i>el</i>Origen</h2>
+        <p>Miguel Auza, lugar donde comenzó una idea que pronto encontraría forma. Su impulso fue Valeria, que con su amor por la repostería y el apoyo de su familia, hizo nacer ROSĒ.</p>
+        <p>Lo que comenzó entre café y postres pronto encontró nuevas posibilidades, y su propuesta creció hasta convertirse en un espacio de gastronomía y convivencia.</p>
+      </div>
+      <div class="grid4"><img src="img/nosotros-0.jpg" alt="Parroquia de Miguel Auza"><img src="img/nosotros-1.jpg" alt="Valeria, fundadora de ROSĒ"><img src="img/nosotros-2.jpg" alt="Mesa decorada con rosas"><img src="img/nosotros-3.jpg" alt="Postre con flores"></div>
+    </div>
+    <div class="filo">
+      <h2 class="t"><i>la</i>Filosofía</h2>
+      <div class="mv">
+        <div><div class="ring"><small>Misión</small><span>Crear</span></div><p>Crear experiencias cálidas y memorables a través de la gastronomía, el cuidado y la creatividad, haciendo que cada visita refleje la pasión con la que se construye ROSĒ.</p></div>
+        <div><div class="ring"><small>Visión</small><span>Crecer</span></div><p>Experiencias cálidas y memorables a través de la gastronomía, el cuidado y la creatividad, haciendo que cada visita refleje la pasión con la que se construye ROSĒ.</p></div>
+      </div>
+      <div class="vals"><h3>Nuestros valores</h3><span>Autenticidad</span><span>Respeto</span><span>Adaptabilidad</span><span>Colaboración</span><span>Crecimiento</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="rw" id="rewards">
+  <div class="wrap">
+    <div class="card ticket"><b>Tu nombre</b><small>NIVEL 1</small><div class="pts">MONEDAS: <em>6</em></div></div>
+    <div>
+      <h2 class="hd"><svg viewBox="0 0 24 24"><use href="#i-e" fill="currentColor"/></svg>REWARDS</h2>
+      <p>Con nuestra tarjeta de cliente frecuente ganas 1 moneda en cada compra. Las monedas se acumulan y las canjeas por productos o descuentos del menú. Muestra tu código QR en caja.</p>
+      <ul class="steps">
+        <li><span class="n"><svg viewBox="0 0 24 24"><use href="#i-e" fill="currentColor"/></svg>3</span>10% de descuento</li>
+        <li><span class="n"><svg viewBox="0 0 24 24"><use href="#i-e" fill="currentColor"/></svg>5</span>Americano</li>
+        <li><span class="n"><svg viewBox="0 0 24 24"><use href="#i-e" fill="currentColor"/></svg>8</span>Latte</li>
+        <li><span class="n"><svg viewBox="0 0 24 24"><use href="#i-e" fill="currentColor"/></svg>10</span>Frappé a elección</li>
+        <li><span class="n"><svg viewBox="0 0 24 24"><use href="#i-e" fill="currentColor"/></svg>12</span>Rebanada de pastel</li>
+        <li><span class="n"><svg viewBox="0 0 24 24"><use href="#i-e" fill="currentColor"/></svg>15</span>20% de descuento</li>
+      </ul>
+      <a class="btn o" href="https://rose-app-miguelauza.netlify.app">Abrir la app de ROSĒ</a>
+    </div>
+  </div>
+</section>
+
+<footer class="ft" id="visita">
+  <div class="wrap">
+    <div><svg class="lg" viewBox="0 0 202 77" fill="currentColor" role="img" aria-label="ROSĒ"><use href="#logo"/></svg><p>Café, repostería y gastronomía.</p></div>
+    <div><h3>Visítanos</h3><p>Miguel Auza, Zacatecas</p><p class="muted">Dirección: ________</p><p class="muted">Horario: ________</p></div>
+    <div><h3>Explora</h3><p><a href="#menu">Menú</a></p><p><a href="#nosotros">Nosotros</a></p><p><a href="#rewards">Rewards</a></p><p><a href="https://rose-app-miguelauza.netlify.app">App de ROSĒ</a></p></div>
+    <div class="cp">© 2026 ROSĒ. Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="96 308 202 77"><path d="M138.66,379.99c-1.61-11.49-5.86-20.82-12.71-24.34,5.73-1.64,10.53-6.44,10.53-14.74,0-10.8-7.88-16.97-19.27-16.97h-20.12v58.23h12.17v-21.65h3c6.12,0,10.61,6.67,13.06,16.62.2.93.39,1.87.59,2.92.51,3.04,1.2,7.33,2.49,11.23h13.45c-1.08-2.24-1.89-5.09-2.43-7.17C139.08,382.76,138.86,381.37,138.66,379.99ZM117.21,348.79h-7.95v-13.11h7.95c3.86,0,6.79,2.3,6.79,6.59S121.07,348.79,117.21,348.79Z"/> <path d="M175.71,323.01c-17.04,0-29.95,13.02-29.95,30.07s12.91,30.06,29.95,30.06,29.99-13.02,29.99-30.06S192.75,323.01,175.71,323.01ZM175.71,370.98c-9.94,0-17.47-7.96-17.47-17.9s7.53-17.9,17.47-17.9,17.39,8.03,17.39,17.9S185.58,370.98,175.71,370.98Z"/> <path d="M240.07,349.56l-7.71-4.62c-2.82-1.63-4.37-3.43-4.37-5.31,0-3,2.32-5.23,7.2-5.23,4.45,0,9.59,2.06,12.59,4.2v-12.93c-3.6-1.63-8.14-2.65-12.5-2.65-15.08,0-20.3,8.82-20.3,16.95,0,6.6,2.4,11.56,10.11,16.02l7.96,4.7c3.25,1.89,4.62,3.69,4.62,5.66,0,3.16-2.56,5.39-7.19,5.39-5.39,0-11.05-2.57-14.22-5.05v13.44c3.69,1.54,9,3,14.73,3,13.53,0,19.61-8.31,19.61-17.47C250.6,359.15,247.6,354.1,240.07,349.56Z"/> <polygon points="295.91 335.69 295.91 323.96 262.77 323.96 262.77 382.19 295.91 382.19 295.91 370.46 274.93 370.46 274.93 358.73 292.11 356.61 292.11 344.88 274.93 346.99 274.93 335.69 295.91 335.69"/> <rect x="268.09" y="309.29" width="22.26" height="8.8"/></symbol>
+  <symbol id="i-e" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 1a11 11 0 1 1 0 22 11 11 0 0 1 0-22ZM8.2 7.6v10.2h7.4v-2.3h-4.8v-2h3.9v-2.2h-3.9V9.9h4.8V7.6Zm1.4-2.4v1.5h5V5.2Z"/></symbol>
+</svg>
+
+<script src="menu.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
